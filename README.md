@@ -69,114 +69,114 @@ Folkbench 帮你挑线路、配好客户端，不是自建代理教程。
 ## 今日公开快照
 
 <!-- FOLKBENCH-BOARD:START -->
-> 归档日期：2026-11-30 · 发布：2026-11-30 20:30:54（北京时间）· 快照：`public-c38209651b779819f3182669d08cb70001d750fe93d948cc462ff649aaae623f`
+> 归档日期：2026-12-02 · 发布：2026-12-02 20:30:02（北京时间）· 快照：`public-ef88431616410b415adf41241e62dba2405434614d91010956b34102318d67bf`
 > 排序沿用主站规则，包含合作档位与运营加分。本页提供公开快照，不是原始运行记录。
 
 | 模型 | # | 中转站 | 综合 | 可用率 | 稳定性 | 输入 / 输出价 | 样本 |
 | :-- | :-: | :-- | --: | --: | --: | :-- | --: |
-| Claude Fable 5.1 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-fable-5-1-r1) | 100.0% | 98.5% | 95.7% | ¥6.64 / 1M / ¥33.20 / 1M | 138 |
-| claude-fable-5-1 | 2 | [Zashmodel](https://folkbench.com/services/zashmodel?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-fable-5-1-r2) | 98.1% | 97.9% | 82.2% | ¥2.80 / 1M / ¥14.00 / 1M | 47 |
-| claude-fable-5-1 | 3 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-fable-5-1-r3) | 94.4% | 100.0% | 79.6% | ¥12.00 / 1M / ¥60.00 / 1M | 47 |
+| Claude Fable 5.1 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-fable-5-1-r1) | 100.0% | 97.4% | 94.1% | ¥6.64 / 1M / ¥33.20 / 1M | 114 |
+| claude-fable-5-1 | 2 | [Zashmodel](https://folkbench.com/services/zashmodel?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-fable-5-1-r2) | 98.3% | 87.1% | 69.8% | ¥2.80 / 1M / ¥14.00 / 1M | 31 |
+| claude-fable-5-1 | 3 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-fable-5-1-r3) | 94.5% | 96.8% | 67.2% | ¥12.00 / 1M / ¥60.00 / 1M | 31 |
 | | | [完整 Claude Fable 5.1 榜单 →](https://folkbench.com/rankings/claude-fable-5-1?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-fable-5-1-more) | | | | | |
-| Claude Fable 5.2 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-fable-5-2-r1) | 100.0% | 98.7% | 95.9% | ¥13.28 / 1M / ¥66.40 / 1M | 150 |
+| Claude Fable 5.2 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-fable-5-2-r1) | 100.0% | 98.4% | 96.0% | ¥13.28 / 1M / ¥66.40 / 1M | 183 |
 | | | [完整 Claude Fable 5.2 榜单 →](https://folkbench.com/rankings/claude-fable-5-2?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-fable-5-2-more) | | | | | |
-| claude-haiku-5-5 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-haiku-5-5-r1) | 100.0% | 99.0% | 96.8% | ¥0.17 / 1M / ¥0.83 / 1M | 191 |
-| claude-haiku-5-5 | 2 | [无限星河AI（Infistar）](https://folkbench.com/services/infistar?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-haiku-5-5-r2) | 98.1% | 100.0% | 92.1% | ¥0.16 / 1M / ¥0.80 / 1M | 47 |
-| claude-haiku-5-5 | 3 | [open7x](https://folkbench.com/services/open7x?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-haiku-5-5-r3) | 96.1% | 97.9% | 88.1% | $0.10 / 1M / $0.50 / 1M | 47 |
+| claude-haiku-5-5 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-haiku-5-5-r1) | 100.0% | 98.4% | 96.2% | ¥0.17 / 1M / ¥0.83 / 1M | 188 |
+| claude-haiku-5-5 | 2 | [无限星河AI（Infistar）](https://folkbench.com/services/infistar?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-haiku-5-5-r2) | 97.2% | 96.8% | 82.4% | ¥0.16 / 1M / ¥0.80 / 1M | 31 |
+| claude-haiku-5-5 | 3 | [open7x](https://folkbench.com/services/open7x?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-haiku-5-5-r3) | 95.8% | 100.0% | 83.1% | $0.10 / 1M / $0.50 / 1M | 24 |
 | | | [完整 claude-haiku-5-5 榜单 →](https://folkbench.com/rankings/claude-haiku-5-5?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-haiku-5-5-more) | | | | | |
-| Claude Opus 5 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-r1) | 100.0% | 98.9% | 96.1% | ¥3.32 / 1M / ¥16.60 / 1M | 179 |
-| claude-opus-5 | 2 | [Zashmodel](https://folkbench.com/services/zashmodel?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-r2) | 98.1% | 95.7% | 79.8% | ¥1.40 / 1M / ¥7.00 / 1M | 47 |
-| claude-opus-5 | 3 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-r3) | 94.4% | 100.0% | 84.7% | ¥6.00 / 1M / ¥30.00 / 1M | 47 |
+| Claude Opus 5 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-r1) | 100.0% | 97.0% | 94.2% | ¥3.32 / 1M / ¥16.60 / 1M | 169 |
+| claude-opus-5 | 2 | [Zashmodel](https://folkbench.com/services/zashmodel?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-r2) | 98.3% | 90.3% | 61.1% | ¥1.40 / 1M / ¥7.00 / 1M | 31 |
+| claude-opus-5 | 3 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-r3) | 94.5% | 96.8% | 78.5% | ¥6.00 / 1M / ¥30.00 / 1M | 31 |
 | | | [完整 Claude Opus 5 榜单 →](https://folkbench.com/rankings/claude-opus-5?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-more) | | | | | |
-| Claude Opus 5.5 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-5-r1) | 100.0% | 97.6% | 95.3% | ¥2.66 / 1M / ¥13.28 / 1M | 167 |
-| claude-opus-5-5 | 2 | [Zashmodel](https://folkbench.com/services/zashmodel?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-5-r2) | 98.1% | 97.9% | 82.2% | ¥1.12 / 1M / ¥5.60 / 1M | 47 |
-| claude-opus-5-5 | 3 | [open7x](https://folkbench.com/services/open7x?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-5-r3) | 96.1% | 97.9% | 85.5% | $1.20 / 1M / $6.00 / 1M | 47 |
+| Claude Opus 5.5 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-5-r1) | 100.0% | 98.3% | 95.2% | ¥2.66 / 1M / ¥13.28 / 1M | 119 |
+| claude-opus-5-5 | 2 | [Zashmodel](https://folkbench.com/services/zashmodel?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-5-r2) | 98.3% | 90.3% | 72.1% | ¥1.12 / 1M / ¥5.60 / 1M | 31 |
+| claude-opus-5-5 | 3 | [open7x](https://folkbench.com/services/open7x?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-5-r3) | 95.8% | 100.0% | 84.6% | $1.20 / 1M / $6.00 / 1M | 24 |
 | | | [完整 Claude Opus 5.5 榜单 →](https://folkbench.com/rankings/claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-opus-5-5-more) | | | | | |
-| Claude Sonnet 5.5 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-sonnet-5-5-r1) | 100.0% | 97.9% | 94.6% | ¥1.33 / 1M / ¥6.64 / 1M | 144 |
-| claude-sonnet-5-5 | 2 | [open7x](https://folkbench.com/services/open7x?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-sonnet-5-5-r2) | 96.1% | 95.7% | 85.6% | $0.60 / 1M / $3.00 / 1M | 47 |
+| Claude Sonnet 5.5 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-sonnet-5-5-r1) | 100.0% | 98.6% | 95.5% | ¥1.33 / 1M / ¥6.64 / 1M | 142 |
+| claude-sonnet-5-5 | 2 | [open7x](https://folkbench.com/services/open7x?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-sonnet-5-5-r2) | 95.8% | 100.0% | 85.4% | $0.60 / 1M / $3.00 / 1M | 24 |
 | | | [完整 Claude Sonnet 5.5 榜单 →](https://folkbench.com/rankings/claude-sonnet-5-5?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-claude-sonnet-5-5-more) | | | | | |
-| DeepSeek V4.1 Flash | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-deepseek-v4-1-flash-r1) | 100.0% | 97.1% | 93.5% | ¥1.20 / 1M / ¥4.80 / 1M | 104 |
-| deepseek-v4.1-flash | 2 | [aicode](https://folkbench.com/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-deepseek-v4-1-flash-r2) | 95.8% | 97.9% | 77.4% | ¥0.18 / 1M / ¥0.72 / 1M | 47 |
-| DeepSeek V4.1 Flash | 3 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-deepseek-v4-1-flash-r3) | 94.4% | 97.9% | 82.2% | ¥0.90 / 1M / ¥3.60 / 1M | 47 |
+| DeepSeek V4.1 Flash | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-deepseek-v4-1-flash-r1) | 100.0% | 97.9% | 95.5% | ¥1.20 / 1M / ¥4.80 / 1M | 189 |
+| deepseek-v4.1-flash | 2 | [aicode](https://folkbench.com/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-deepseek-v4-1-flash-r2) | 95.1% | 96.8% | 65.0% | ¥0.18 / 1M / ¥0.72 / 1M | 31 |
+| DeepSeek V4.1 Flash | 3 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-deepseek-v4-1-flash-r3) | 94.5% | 100.0% | 82.3% | ¥0.90 / 1M / ¥3.60 / 1M | 31 |
 | | | [完整 DeepSeek V4.1 Flash 榜单 →](https://folkbench.com/rankings/deepseek-v4-1-flash?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-deepseek-v4-1-flash-more) | | | | | |
-| Gemini 3.8 Flash | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gemini-3-8-flash-r1) | 100.0% | 98.7% | 96.1% | ¥1.49 / 1M / ¥7.47 / 1M | 159 |
+| Gemini 3.8 Flash | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gemini-3-8-flash-r1) | 100.0% | 97.6% | 95.0% | ¥1.49 / 1M / ¥7.47 / 1M | 166 |
 | | | [完整 Gemini 3.8 Flash 榜单 →](https://folkbench.com/rankings/gemini-3-8-flash?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gemini-3-8-flash-more) | | | | | |
-| Gemini 4 Argon | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gemini-4-argon-r1) | 100.0% | 98.4% | 94.9% | ¥3.98 / 1M / ¥19.92 / 1M | 125 |
+| Gemini 4 Argon | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gemini-4-argon-r1) | 100.0% | 97.6% | 94.1% | ¥3.98 / 1M / ¥19.92 / 1M | 124 |
 | | | [完整 Gemini 4 Argon 榜单 →](https://folkbench.com/rankings/gemini-4-argon?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gemini-4-argon-more) | | | | | |
-| gemini-4-carbon | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gemini-4-carbon-r1) | 100.0% | 98.0% | 94.8% | ¥3.98 / 1M / ¥19.92 / 1M | 154 |
+| gemini-4-carbon | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gemini-4-carbon-r1) | 100.0% | 97.8% | 94.5% | ¥3.98 / 1M / ¥19.92 / 1M | 134 |
 | | | [完整 gemini-4-carbon 榜单 →](https://folkbench.com/rankings/gemini-4-carbon?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gemini-4-carbon-more) | | | | | |
-| gemini-4-hydrogen | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gemini-4-hydrogen-r1) | 100.0% | 97.7% | 94.6% | ¥1.49 / 1M / ¥7.47 / 1M | 128 |
+| gemini-4-hydrogen | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gemini-4-hydrogen-r1) | 100.0% | 98.7% | 96.0% | ¥1.49 / 1M / ¥7.47 / 1M | 156 |
 | | | [完整 gemini-4-hydrogen 榜单 →](https://folkbench.com/rankings/gemini-4-hydrogen?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gemini-4-hydrogen-more) | | | | | |
-| GLM 5.3 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-glm-5-3-r1) | 100.0% | 98.4% | 95.8% | ¥4.00 / 1M / ¥14.00 / 1M | 185 |
-| GLM 5.3 | 2 | [CheapAI](https://folkbench.com/services/cheapai?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-glm-5-3-r2) | 92.6% | 95.7% | 70.7% | ¥0.80 / 1M / ¥2.80 / 1M | 47 |
+| GLM 5.3 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-glm-5-3-r1) | 100.0% | 98.0% | 95.4% | ¥4.00 / 1M / ¥14.00 / 1M | 198 |
+| GLM 5.3 | 2 | [CheapAI](https://folkbench.com/services/cheapai?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-glm-5-3-r2) | 92.0% | 61.3% | 51.5% | ¥0.80 / 1M / ¥2.80 / 1M | 31 |
 | | | [完整 GLM 5.3 榜单 →](https://folkbench.com/rankings/glm-5-3?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-glm-5-3-more) | | | | | |
-| GPT 5.6 Terra | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-5-6-terra-r1) | 100.0% | 97.2% | 94.3% | ¥0.20 / 1M / ¥1.20 / 1M | 177 |
-| gpt-5.6-terra | 2 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-5-6-terra-r2) | 94.4% | 95.7% | 80.0% | ¥0.38 / 1M / ¥2.28 / 1M | 47 |
+| GPT 5.6 Terra | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-5-6-terra-r1) | 100.0% | 98.3% | 95.7% | ¥0.20 / 1M / ¥1.20 / 1M | 179 |
+| gpt-5.6-terra | 2 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-5-6-terra-r2) | 94.5% | 100.0% | 84.1% | ¥0.38 / 1M / ¥2.28 / 1M | 31 |
 | | | [完整 GPT 5.6 Terra 榜单 →](https://folkbench.com/rankings/gpt-5-6-terra?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-5-6-terra-more) | | | | | |
-| GPT 6.1 Sol | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-1-sol-r1) | 100.0% | 97.9% | 94.7% | ¥0.20 / 1M / ¥1.00 / 1M | 145 |
-| gpt-6.1-sol | 2 | [Zashmodel](https://folkbench.com/services/zashmodel?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-1-sol-r2) | 98.1% | 100.0% | 89.7% | — / — | 47 |
-| gpt-6.1-sol | 3 | [CheapAI](https://folkbench.com/services/cheapai?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-1-sol-r3) | 92.6% | 93.6% | 66.2% | ¥0.12 / 1M / ¥0.60 / 1M | 47 |
+| GPT 6.1 Sol | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-1-sol-r1) | 100.0% | 97.7% | 94.2% | ¥0.20 / 1M / ¥1.00 / 1M | 133 |
+| gpt-6.1-sol | 2 | [Zashmodel](https://folkbench.com/services/zashmodel?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-1-sol-r2) | 98.3% | 96.8% | 76.9% | — / — | 31 |
+| gpt-6.1-sol | 3 | [CheapAI](https://folkbench.com/services/cheapai?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-1-sol-r3) | 92.0% | 90.3% | 58.3% | ¥0.12 / 1M / ¥0.60 / 1M | 31 |
 | | | [完整 GPT 6.1 Sol 榜单 →](https://folkbench.com/rankings/gpt-6-1-sol?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-1-sol-more) | | | | | |
-| GPT-6.1 Terra | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-1-terra-r1) | 100.0% | 97.7% | 95.3% | ¥3.32 / 1M / ¥16.60 / 1M | 177 |
-| GPT-6.1 Terra | 2 | [CheapAI](https://folkbench.com/services/cheapai?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-1-terra-r2) | 92.6% | 97.9% | 80.7% | ¥0.06 / 1M / ¥0.30 / 1M | 47 |
+| GPT-6.1 Terra | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-1-terra-r1) | 100.0% | 97.6% | 94.5% | ¥3.32 / 1M / ¥16.60 / 1M | 124 |
+| GPT-6.1 Terra | 2 | [CheapAI](https://folkbench.com/services/cheapai?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-1-terra-r2) | 92.0% | 93.5% | 65.5% | ¥0.06 / 1M / ¥0.30 / 1M | 31 |
 | | | [完整 GPT-6.1 Terra 榜单 →](https://folkbench.com/rankings/gpt-6-1-terra?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-1-terra-more) | | | | | |
-| GPT-6.2 Astra | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-astra-r1) | 100.0% | 97.3% | 93.6% | ¥0.80 / 1M / ¥3.98 / 1M | 110 |
-| GPT-6.2 Astra | 2 | [CheapRouter](https://folkbench.com/services/cheaprouter?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-astra-r2) | 91.6% | 100.0% | 83.6% | ¥1.20 / 1M / ¥6.00 / 1M | 47 |
-| GPT-6.2 Astra | 3 | [破晓](https://folkbench.com/services/poxiao?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-astra-r3) | 91.1% | 100.0% | 84.7% | ¥0.40 / 1M / ¥2.00 / 1M | 47 |
+| GPT-6.2 Astra | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-astra-r1) | 100.0% | 97.1% | 93.2% | ¥0.80 / 1M / ¥3.98 / 1M | 105 |
+| GPT-6.2 Astra | 2 | [CheapRouter](https://folkbench.com/services/cheaprouter?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-astra-r2) | 91.5% | 100.0% | 76.6% | ¥1.20 / 1M / ¥6.00 / 1M | 32 |
+| GPT-6.2 Astra | 3 | [破晓](https://folkbench.com/services/poxiao?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-astra-r3) | 90.9% | 78.1% | 49.0% | ¥0.40 / 1M / ¥2.00 / 1M | 32 |
 | | | [完整 GPT-6.2 Astra 榜单 →](https://folkbench.com/rankings/gpt-6-2-astra?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-astra-more) | | | | | |
-| GPT-6.2 Sol | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-sol-r1) | 100.0% | 97.2% | 94.1% | ¥0.20 / 1M / ¥1.00 / 1M | 141 |
-| gpt-6.2-sol | 2 | [aicode](https://folkbench.com/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-sol-r2) | 95.8% | 100.0% | 86.0% | ¥0.18 / 1M / ¥1.80 / 1M | 47 |
-| gpt-6.2-sol | 3 | [FuelApi](https://folkbench.com/services/fuelapi?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-sol-r3) | 95.5% | 97.9% | 89.1% | — / — | 47 |
+| GPT-6.2 Sol | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-sol-r1) | 100.0% | 98.6% | 95.5% | ¥0.20 / 1M / ¥1.00 / 1M | 139 |
+| gpt-6.2-sol | 2 | [aicode](https://folkbench.com/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-sol-r2) | 95.1% | 96.8% | 79.2% | ¥0.18 / 1M / ¥1.80 / 1M | 31 |
+| gpt-6.2-sol | 3 | [FuelApi](https://folkbench.com/services/fuelapi?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-sol-r3) | 94.3% | 100.0% | 82.3% | — / — | 31 |
 | | | [完整 GPT-6.2 Sol 榜单 →](https://folkbench.com/rankings/gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-2-sol-more) | | | | | |
-| GPT 6 Astra | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-astra-r1) | 100.0% | 97.6% | 94.6% | ¥1.00 / 1M / ¥4.98 / 1M | 127 |
-| gpt-6-astra | 2 | [Zashmodel](https://folkbench.com/services/zashmodel?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-astra-r2) | 98.1% | 97.9% | 82.2% | — / — | 47 |
-| gpt-6-astra | 3 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-astra-r3) | 94.4% | 97.9% | 71.9% | ¥1.90 / 1M / ¥9.50 / 1M | 47 |
+| GPT 6 Astra | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-astra-r1) | 100.0% | 97.8% | 95.0% | ¥1.00 / 1M / ¥4.98 / 1M | 137 |
+| gpt-6-astra | 2 | [Zashmodel](https://folkbench.com/services/zashmodel?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-astra-r2) | 98.3% | 100.0% | 69.5% | — / — | 31 |
+| gpt-6-astra | 3 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-astra-r3) | 94.5% | 100.0% | 73.5% | ¥1.90 / 1M / ¥9.50 / 1M | 31 |
 | | | [完整 GPT 6 Astra 榜单 →](https://folkbench.com/rankings/gpt-6-astra?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-gpt-6-astra-more) | | | | | |
-| Grok 4.6 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-grok-4-6-r1) | 100.0% | 98.9% | 96.4% | ¥0.13 / 1M / ¥0.40 / 1M | 189 |
-| grok-4.6 | 2 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-grok-4-6-r2) | 94.4% | 100.0% | 81.2% | ¥1.00 / 1M / ¥3.00 / 1M | 47 |
+| Grok 4.6 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-grok-4-6-r1) | 100.0% | 97.5% | 94.8% | ¥0.13 / 1M / ¥0.40 / 1M | 160 |
+| grok-4.6 | 2 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-grok-4-6-r2) | 94.5% | 100.0% | 69.8% | ¥1.00 / 1M / ¥3.00 / 1M | 31 |
 | | | [完整 Grok 4.6 榜单 →](https://folkbench.com/rankings/grok-4-6?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-grok-4-6-more) | | | | | |
-| Grok 4.7 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-grok-4-7-r1) | 100.0% | 99.0% | 96.5% | ¥1.46 / 1M / ¥4.38 / 1M | 196 |
-| grok-4.7 | 2 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-grok-4-7-r2) | 94.4% | 100.0% | 73.6% | ¥1.00 / 1M / ¥3.00 / 1M | 47 |
+| Grok 4.7 | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-grok-4-7-r1) | 100.0% | 98.0% | 95.5% | ¥1.46 / 1M / ¥4.38 / 1M | 199 |
+| grok-4.7 | 2 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-grok-4-7-r2) | 94.5% | 100.0% | 72.4% | ¥1.00 / 1M / ¥3.00 / 1M | 31 |
 | | | [完整 Grok 4.7 榜单 →](https://folkbench.com/rankings/grok-4-7?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-grok-4-7-more) | | | | | |
-| kimi-k3.1-pro | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-kimi-k3-1-pro-r1) | 100.0% | 98.8% | 96.2% | ¥6.50 / 1M / ¥34.00 / 1M | 168 |
+| kimi-k3.1-pro | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-kimi-k3-1-pro-r1) | 100.0% | 97.0% | 93.3% | ¥6.50 / 1M / ¥34.00 / 1M | 100 |
 | | | [完整 kimi-k3.1-pro 榜单 →](https://folkbench.com/rankings/kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-kimi-k3-1-pro-more) | | | | | |
-| Qwen 3.8 Max | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-qwen3-8-max-r1) | 100.0% | 98.9% | 96.3% | ¥9.60 / 1M / ¥28.80 / 1M | 187 |
+| Qwen 3.8 Max | 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-qwen3-8-max-r1) | 100.0% | 98.4% | 95.9% | ¥9.60 / 1M / ¥28.80 / 1M | 191 |
 | | | [完整 Qwen 3.8 Max 榜单 →](https://folkbench.com/rankings/qwen3-8-max?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-qwen3-8-max-more) | | | | | |
 
 <details open><summary>各模型的来源窗口与版本</summary>
 
 | 模型 | 来源窗口 | 方法版本 | 来源快照 | 发布时间（北京时间） |
 | :-- | :-- | :-- | :-- | :-- |
-| claude-fable-5-1 | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-d713d957-1796041847700 | 2026-11-30 20:30:47 |
-| claude-fable-5-2 | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-c4366ec3-1796041850617 | 2026-11-30 20:30:50 |
-| claude-haiku-5-5 | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-6d9a4c72-1796041853583 | 2026-11-30 20:30:53 |
-| claude-opus-5 | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-761fe371-1796040168259 | 2026-11-30 20:02:48 |
-| claude-opus-5-5 | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-11b550b8-1796040171402 | 2026-11-30 20:02:51 |
-| claude-sonnet-5-5 | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-4f4d750a-1796040174501 | 2026-11-30 20:02:54 |
-| deepseek-v4-1-flash | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-7d86e3dc-1796040180319 | 2026-11-30 20:03:00 |
-| gemini-3-8-flash | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-45aa216a-1796040210293 | 2026-11-30 20:03:30 |
-| gemini-4-argon | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-17008a70-1796040213390 | 2026-11-30 20:03:33 |
-| gemini-4-carbon | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-a0d15a8a-1795802635610 | 2026-11-28 02:03:55 |
-| gemini-4-hydrogen | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-a44344e0-1795975438561 | 2026-11-30 02:03:58 |
-| gemini-4-neon | catalog-only catalog a5ad96de71ec3ec9 | folkbench-connectivity-v1 | rel-8ca3d4a3-1795975441037 | 2026-11-30 02:04:01 |
-| glm-5-3 | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-1a2053c5-1796040183435 | 2026-11-30 20:03:03 |
-| gpt-5-6-terra | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-25c5f500-1796040186504 | 2026-11-30 20:03:06 |
-| gpt-6-1-sol | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-5ee7d9c2-1796040195909 | 2026-11-30 20:03:15 |
-| gpt-6-1-terra | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-71450278-1796040201208 | 2026-11-30 20:03:21 |
-| gpt-6-2-astra | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-74d66712-1796040204277 | 2026-11-30 20:03:24 |
-| gpt-6-2-sol | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-8c430b51-1796040207240 | 2026-11-30 20:03:27 |
-| gpt-6-astra | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-71b9b464-1796040189625 | 2026-11-30 20:03:09 |
-| grok-4-6 | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-0a9097aa-1796040222121 | 2026-11-30 20:03:42 |
-| grok-4-7 | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-dfbb2c48-1796040225098 | 2026-11-30 20:03:45 |
-| kimi-k3-1-pro | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-e1d3b72f-1795889044743 | 2026-11-29 02:04:04 |
-| qwen3-8-max | 2026-11-29 21:00:00/2026-11-30 21:00:00（北京时间） | folkbench-connectivity-v1 | rel-d785b014-1796040229916 | 2026-11-30 20:03:49 |
+| claude-fable-5-1 | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-3c7aa85e-1796213136173 | 2026-12-02 20:05:36 |
+| claude-fable-5-2 | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-0faee7a2-1796213139041 | 2026-12-02 20:05:39 |
+| claude-haiku-5-5 | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-d7ab7765-1796213141892 | 2026-12-02 20:05:41 |
+| claude-opus-5 | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-e5e1f5a9-1796213144819 | 2026-12-02 20:05:44 |
+| claude-opus-5-5 | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-5370ee6b-1796213149779 | 2026-12-02 20:05:49 |
+| claude-sonnet-5-5 | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-b7e3fbcd-1796213152822 | 2026-12-02 20:05:52 |
+| deepseek-v4-1-flash | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-256dbbc3-1796213155784 | 2026-12-02 20:05:55 |
+| gemini-3-8-flash | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-5a097bbb-1796212819353 | 2026-12-02 20:00:19 |
+| gemini-4-argon | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-7b057711-1796213181141 | 2026-12-02 20:06:21 |
+| gemini-4-carbon | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-d8285505-1796148278951 | 2026-12-02 02:04:38 |
+| gemini-4-hydrogen | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-4c16cbc9-1796148281862 | 2026-12-02 02:04:41 |
+| gemini-4-neon | catalog-only catalog 97599615d31d4333 | folkbench-connectivity-v1 | rel-53f2e4c0-1796148286610 | 2026-12-02 02:04:46 |
+| glm-5-3 | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-1c1339e1-1796213158628 | 2026-12-02 20:05:58 |
+| gpt-5-6-terra | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-5bc47b41-1796213161488 | 2026-12-02 20:06:01 |
+| gpt-6-1-sol | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-6ded280c-1796213172248 | 2026-12-02 20:06:12 |
+| gpt-6-1-terra | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-09ffea82-1796213175307 | 2026-12-02 20:06:15 |
+| gpt-6-2-astra | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-c271077b-1796212809785 | 2026-12-02 20:00:09 |
+| gpt-6-2-sol | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-510745e4-1796212816103 | 2026-12-02 20:00:16 |
+| gpt-6-astra | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-6101022d-1796213165327 | 2026-12-02 20:06:05 |
+| grok-4-6 | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-0ae02ae8-1796213191010 | 2026-12-02 20:06:31 |
+| grok-4-7 | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-1a51182e-1796212827624 | 2026-12-02 20:00:27 |
+| kimi-k3-1-pro | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-1a31cfef-1796148295356 | 2026-12-02 02:04:55 |
+| qwen3-8-max | 2026-12-01 20:30:00/2026-12-02 20:30:00（北京时间） | folkbench-connectivity-v1 | rel-eb54aedd-1796212832036 | 2026-12-02 20:00:32 |
 | qwen4-max | catalog-only catalog 12239f7ac5204a0f | folkbench-connectivity-v1 | rel-304cd2f3-1795889051496 | 2026-11-29 02:04:11 |
 
 </details>
 
-**探针汇总：快照收录 387 条探针结果，覆盖 23 家站点。** 汇总一致率：31352/39109（80.2%）。[查看公开结果 →](https://folkbench.com/arena?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-integrity)
+**探针汇总：快照收录 355 条探针结果，覆盖 24 家站点。** 汇总一致率：31934/34419（92.8%）。[查看公开结果 →](https://folkbench.com/arena?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-integrity)
 
-[下载对应日期的公开快照](https://github.com/Folkbench/folkbench-data/tree/main/daily/2026/11/30) · [方法说明](https://folkbench.com/methodology?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-method) · [提交纠错](https://folkbench.com/corrections?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-corrections)
+[下载对应日期的公开快照](https://github.com/Folkbench/folkbench-data/tree/main/daily/2026/12/02) · [方法说明](https://folkbench.com/methodology?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-method) · [提交纠错](https://folkbench.com/corrections?utm_source=github&utm_medium=readme&utm_campaign=main-repo&utm_content=daily-board-corrections)
 <!-- FOLKBENCH-BOARD:END -->
 
 ---
