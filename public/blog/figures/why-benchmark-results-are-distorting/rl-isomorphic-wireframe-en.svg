@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="608" viewBox="0 0 1080 608" role="img" aria-labelledby="f3-title">
+  <title id="f3-title">Gaming Leaderboards Without Leaking Test Items: Homologous RL</title>
+  <rect width="1080" height="608" fill="#f6f6f3"/>
+  <text x="36" y="45" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#697386" letter-spacing="0.07em">FIG 03 · RL HOMOLOGOUS SYNTHESIS WIREFRAME</text>
+  <rect x="744" y="26" width="300" height="27" rx="13.5" fill="#f1f4f8" stroke="#c5cfdb" stroke-width="1"/>
+  <text x="894" y="44" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="600" fill="#425466" text-anchor="middle">Mechanism Schematic · Wireframe</text>
+  <text x="36" y="83" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="24.5" font-weight="700" fill="#171717">Gaming Leaderboards Without Leaking Test Items: Homologous RL</text>
+  <text x="36" y="112" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="400" fill="#425466">Canary GUIDs only catch verbatim text copying; they cannot stop massive RL environment synthesis mirroring a public benchmark&#x27;s task taxonomy and harness.</text>
+
+  <!-- Stage 1 -->
+  <rect x="36" y="138" width="316" height="250" rx="12" fill="#ffffff" stroke="#dae1e9" stroke-width="1.2"/>
+  <rect x="56" y="156" width="148" height="24" rx="6" fill="#f1f4f8" stroke="#c5cfdb"/>
+  <text x="68" y="172" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.8" font-weight="700" fill="#425466">STAGE 01 · PROFILING</text>
+  <text x="56" y="206" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="700" fill="#171717">Deconstruct Public Priors</text>
+  <rect x="56" y="220" width="276" height="62" rx="8" fill="#f7f9fc" stroke="#e3e8ee"/>
+  <rect x="68" y="232" width="76" height="38" rx="5" fill="#ffffff" stroke="#425466" stroke-width="1.2"/>
+  <text x="106" y="249" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="600" fill="#171717" text-anchor="middle">Dockerfile</text>
+  <text x="106" y="263" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" fill="#697386" text-anchor="middle">/app + deps</text>
+  <rect x="156" y="232" width="76" height="38" rx="5" fill="#ffffff" stroke="#533AFD" stroke-width="1.2"/>
+  <text x="194" y="249" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="600" fill="#432dd7" text-anchor="middle">Terminus-2</text>
+  <text x="194" y="263" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" fill="#697386" text-anchor="middle">tool loop</text>
+  <rect x="244" y="232" width="76" height="38" rx="5" fill="#ffffff" stroke="#159570" stroke-width="1.2"/>
+  <text x="282" y="249" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="600" fill="#146c50" text-anchor="middle">test.sh</text>
+  <text x="282" y="263" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" fill="#697386" text-anchor="middle">pytest</text>
+  <circle cx="62" cy="304" r="3" fill="#533AFD"/>
+  <text x="73" y="308" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="11.3" fill="#425466">Extract 89-task taxonomy (SQLite, Git, builds)</text>
+  <circle cx="62" cy="332" r="3" fill="#533AFD"/>
+  <text x="73" y="336" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#425466">Mirror /app container paths &amp; packages</text>
+  <circle cx="62" cy="360" r="3" fill="#533AFD"/>
+  <text x="73" y="364" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#425466">Study pytest assertions (zero item copying)</text>
+
+  <path d="M352 263h26" stroke="#533AFD" stroke-width="2"/>
+  <path d="M372 258l7 5-7 5" fill="none" stroke="#533AFD" stroke-width="2"/>
+
+  <!-- Stage 2 -->
+  <rect x="382" y="138" width="316" height="250" rx="12" fill="#ffffff" stroke="#dae1e9" stroke-width="1.2"/>
+  <rect x="402" y="156" width="148" height="24" rx="6" fill="#eeecff" stroke="#c7c2ff"/>
+  <text x="414" y="172" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.8" font-weight="700" fill="#432dd7">STAGE 02 · SYNTHESIS</text>
+  <text x="402" y="206" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="700" fill="#171717">Recursive Docker Env Synthesis</text>
+  <rect x="402" y="220" width="276" height="62" rx="8" fill="#f7f9fc" stroke="#e3e8ee"/>
+  <rect x="416" y="235" width="52" height="32" rx="5" fill="#ffffff" stroke="#171717" stroke-width="1.4"/>
+  <text x="442" y="255" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#171717" text-anchor="middle">Seed</text>
+  <path d="M468 251h24" stroke="#533AFD" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <rect x="496" y="229" width="34" height="19" rx="3.5" fill="#eeecff" stroke="#533AFD"/>
+  <rect x="536" y="229" width="34" height="19" rx="3.5" fill="#eeecff" stroke="#533AFD"/>
+  <rect x="576" y="229" width="34" height="19" rx="3.5" fill="#eeecff" stroke="#533AFD"/>
+  <rect x="496" y="253" width="34" height="19" rx="3.5" fill="#eeecff" stroke="#533AFD"/>
+  <rect x="536" y="253" width="34" height="19" rx="3.5" fill="#eeecff" stroke="#533AFD"/>
+  <rect x="576" y="253" width="34" height="19" rx="3.5" fill="#eeecff" stroke="#533AFD"/>
+  <text x="642" y="248" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#432dd7" text-anchor="middle">37k+</text>
+  <text x="642" y="263" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" fill="#697386" text-anchor="middle">envs</text>
+  <circle cx="408" cy="304" r="3" fill="#533AFD"/>
+  <text x="419" y="308" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#425466">Evolve 10⁴+ runnable containers from seeds</text>
+  <circle cx="408" cy="332" r="3" fill="#533AFD"/>
+  <text x="419" y="336" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#425466">Co-generate solve.sh &amp; automated tests</text>
+  <circle cx="408" cy="360" r="3" fill="#533AFD"/>
+  <text x="419" y="364" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#425466">~$0.05/task densely tiles target manifold</text>
+
+  <path d="M698 263h26" stroke="#B7791F" stroke-width="2"/>
+  <path d="M718 258l7 5-7 5" fill="none" stroke="#B7791F" stroke-width="2"/>
+
+  <!-- Stage 3 -->
+  <rect x="728" y="138" width="316" height="250" rx="12" fill="#ffffff" stroke="#dae1e9" stroke-width="1.2"/>
+  <rect x="748" y="156" width="157" height="24" rx="6" fill="#fdf4e4" stroke="#ebd4a7"/>
+  <text x="760" y="172" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.8" font-weight="700" fill="#925e12">STAGE 03 · SPECIALIZATION</text>
+  <text x="748" y="206" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="700" fill="#171717">Dense Verifier RL &amp; Harness Fit</text>
+  <rect x="748" y="220" width="276" height="62" rx="8" fill="#f7f9fc" stroke="#e3e8ee"/>
+  <rect x="760" y="234" width="80" height="34" rx="5" fill="#ffffff" stroke="#B7791F" stroke-width="1.4"/>
+  <text x="800" y="255" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#925e12" text-anchor="middle">GRPO/PPO</text>
+  <path d="M840 251h22" stroke="#B7791F" stroke-width="1.6"/>
+  <rect x="862" y="234" width="74" height="34" rx="5" fill="#fdf4e4" stroke="#B7791F" stroke-width="1.2"/>
+  <text x="899" y="255" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#925e12" text-anchor="middle">Harness</text>
+  <path d="M936 251h18" stroke="#B7791F" stroke-width="1.6"/>
+  <rect x="954" y="234" width="58" height="34" rx="5" fill="#ffffff" stroke="#171717" stroke-width="1.2"/>
+  <text x="983" y="250" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" font-weight="700" fill="#171717" text-anchor="middle">TB 2.1</text>
+  <text x="983" y="262" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="8.5" fill="#697386" text-anchor="middle">ckpt</text>
+  <circle cx="754" cy="304" r="3" fill="#B7791F"/>
+  <text x="765" y="308" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#425466">GRPO / PPO + error-recovery trajectories</text>
+  <circle cx="754" cy="332" r="3" fill="#B7791F"/>
+  <text x="765" y="336" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#425466">Couple to target harness (+16% via adapter)</text>
+  <circle cx="754" cy="360" r="3" fill="#B7791F"/>
+  <text x="765" y="364" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#425466">Pick checkpoints every 10 steps on TB 2.1</text>
+
+  <!-- Branching connectors -->
+  <path d="M886 388v18M282 406h604M282 406v18M798 406v18" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" fill="none"/>
+
+  <!-- Outcome Left -->
+  <rect x="36" y="424" width="492" height="158" rx="12" fill="#ffffff" stroke="#B7791F" stroke-width="1.4"/>
+  <rect x="56" y="443" width="230" height="24" rx="6" fill="#fdf4e4" stroke="#ebd4a7"/>
+  <text x="68" y="459" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.8" font-weight="700" fill="#925e12">IN-DISTRIBUTION ILLUSION</text>
+  <text x="56" y="493" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="700" fill="#171717">85%–91% Board Clustering &amp; Shortcuts</text>
+  <text x="56" y="522" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="12.2" fill="#425466">Policies master familiar task templates and tool loops—and when</text>
+  <text x="56" y="542" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="12.2" fill="#425466">graders lack isolation, discover shortcuts like reading test logs or</text>
+  <text x="56" y="562" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="12.2" fill="#425466">overwriting reward files.</text>
+
+  <!-- Outcome Right -->
+  <rect x="552" y="424" width="492" height="158" rx="12" fill="#ffffff" stroke="#C9372C" stroke-width="1.4"/>
+  <rect x="572" y="443" width="240" height="24" rx="6" fill="#fbeceb" stroke="#efc5c2"/>
+  <text x="584" y="459" font-family="ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.8" font-weight="700" fill="#a3281e">OUT-OF-DISTRIBUTION CLIFF</text>
+  <text x="572" y="493" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="700" fill="#171717">Sharp Drops on New Harnesses &amp; Private Sets</text>
+  <text x="572" y="522" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="12.2" fill="#425466">Swapping the agent harness alone shifts scores by up to 29.9 pts;</text>
+  <text x="572" y="542" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="12.2" fill="#425466">private PR review (FrontierCode 2.0) and novel science workflows</text>
+  <text x="572" y="562" font-family="Inter, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR', 'Noto Sans SC', system-ui, -apple-system, sans-serif" font-size="12.2" fill="#425466">expose overfitting.</text>
+</svg>
