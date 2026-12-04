@@ -16,6 +16,12 @@
 
 <br>
 
+# Folkbench
+
+官网：https://folkbench.com
+
+Folkbench 把 AI 中转站的公开目录与榜单快照放在一起，让你按模型比较可用率、稳定性、响应速度和成本。浏览官网无需注册。选好线路后，用 **Folkbench Switch** 在本地管理 Claude Code、Codex、Gemini CLI 等工具的连接配置。
+
 ## 中转站推荐
 
 以下中转站支持 Folkbench 的持续运营。
@@ -181,11 +187,6 @@ Folkbench 帮你挑线路、配好客户端，不是自建代理教程。
 <!-- FOLKBENCH-BOARD:END -->
 
 ---
-
-## Folkbench
-
-Folkbench 把 AI 中转站的公开目录与榜单快照放在一起，让你按模型比较可用率、稳定性、响应速度和成本。选好线路后，用 **Folkbench Switch** 在本地管理 Claude Code、Codex、Gemini CLI 等工具的连接配置。
-
 
 <table width="100%">
 <tr>

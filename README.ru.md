@@ -2,6 +2,8 @@
 
 # Folkbench на русском
 
+Официальный сайт: https://ru.folkbench.com/
+
 **[ru.folkbench.com](https://ru.folkbench.com/?utm_source=github&utm_medium=referral&utm_campaign=ru_matrix_v1&utm_content=main_repo_ru_readme)** — каталог и замеры API нейросетей для русскоязычных разработчиков
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md)

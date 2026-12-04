@@ -18,7 +18,11 @@ for (const name of ['README.md', 'README.en.md', 'README.es.md']) {
     if (name === 'README.md') {
       const links = [...text.matchAll(/https:\/\/folkbench\.com[^\s)"<>]*/g)]
       assert(links.length > 0)
+      // The opening names the official site once as a plain address; every other link keeps its GitHub parameters.
+      const officialSite = 'https://folkbench.com'
+      assert.equal(links.filter(([link]) => link === officialSite).length, 1)
       for (const [link] of links) {
+        if (link === officialSite) continue
         const url = new URL(link.replaceAll('&amp;', '&'))
         // Station links go through the /go leave page, which adds the station's AFF signup link server-side.
         if (url.pathname.startsWith('/go/')) {

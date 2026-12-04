@@ -16,6 +16,12 @@
 
 <br>
 
+# Folkbench
+
+Official website: https://folkbench.com
+
+Folkbench brings public AI API relay benchmarks together so you can compare availability, stability, latency and cost for the same model. Browsing the site does not require an account. Once you pick a route, use **Folkbench Switch** to manage connection settings locally for Claude Code, Codex, Gemini CLI and other tools.
+
 ## Sponsors
 
 These relays support Folkbench's ongoing benchmarks. [Become a sponsor →](https://folkbench.com/vendor/login?utm_source=github&utm_campaign=readme_en)
@@ -44,11 +50,6 @@ These relays support Folkbench's ongoing benchmarks. [Become a sponsor →](http
 </table>
 
 ---
-
-## Folkbench
-
-Folkbench brings public AI API relay benchmarks together so you can compare availability, stability, latency and cost for the same model. Once you pick a route, use **Folkbench Switch** to manage connection settings locally for Claude Code, Codex, Gemini CLI and other tools.
-
 
 <table width="100%">
 <tr>

@@ -16,6 +16,12 @@
 
 <br>
 
+# Folkbench
+
+Sitio oficial: https://folkbench.com/es/
+
+Folkbench reúne evaluaciones públicas de estaciones de API de IA para comparar disponibilidad, estabilidad, latencia y costo de un mismo modelo. Una vez elegida la conexión, usa **Folkbench Switch** para administrar localmente la configuración de Claude Code, Codex, Gemini CLI y otras herramientas.
+
 ## Patrocinadores
 
 Estas estaciones apoyan las mediciones continuas de Folkbench. [Hazte patrocinador →](https://folkbench.com/vendor/login?utm_source=github&utm_campaign=readme_es)
@@ -44,11 +50,6 @@ Estas estaciones apoyan las mediciones continuas de Folkbench. [Hazte patrocinad
 </table>
 
 ---
-
-## Folkbench
-
-Folkbench reúne evaluaciones públicas de estaciones de API de IA para comparar disponibilidad, estabilidad, latencia y costo de un mismo modelo. Una vez elegida la conexión, usa **Folkbench Switch** para administrar localmente la configuración de Claude Code, Codex, Gemini CLI y otras herramientas.
-
 
 <table width="100%">
 <tr>

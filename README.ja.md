@@ -16,6 +16,12 @@
 
 <br>
 
+# Folkbench
+
+公式サイト：https://folkbench.com/ja/
+
+Folkbench は AI API プロバイダーの公開ベンチマークを集約し、同じモデルの稼働率・安定性・応答速度・コストを比較できるようにします。回線を選んだら、**Folkbench Switch** で Claude Code、Codex、Gemini CLI などの接続設定をローカルで管理できます。
+
 ## スポンサー
 
 <table>
@@ -34,11 +40,6 @@
 </table>
 
 ---
-
-## Folkbench
-
-Folkbench は AI API プロバイダーの公開ベンチマークを集約し、同じモデルの稼働率・安定性・応答速度・コストを比較できるようにします。回線を選んだら、**Folkbench Switch** で Claude Code、Codex、Gemini CLI などの接続設定をローカルで管理できます。
-
 
 <table width="100%">
 <tr>
